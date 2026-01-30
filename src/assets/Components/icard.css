@@ -1,0 +1,9 @@
+.container{
+    border: 2px solid rgb(223, 51, 51);
+    background-color: rgb(97, 194, 247);
+    color: black;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+}
